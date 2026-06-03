@@ -1,0 +1,26 @@
+# Virtual Environment
+.venv/
+venv/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Dataset
+dataset/
+data/raw/
+
+# Output files
+data/processed/*.csv
+reports/*.pdf
+
+# VS Code
+.vscode/
+
+# OS Files
+.DS_Store
+Thumbs.db
